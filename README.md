@@ -48,7 +48,7 @@ My default habit is to look at the evidence first and form the opinion after. It
 <!-- TOOLBOX:START -->
 | Area | What I work with |
 | :-- | :-- |
-| **Languages in my repos** | TypeScript, JavaScript, CSS, Python, HTML |
+| **Languages in my repos** | Python, PHP, JavaScript, Cython, TypeScript, CSS, Jupyter, HTML |
 | **Frontend** | React, Next.js, Redux, React Native, TypeScript, Tailwind CSS |
 | **Backend** | Node.js, Python (FastAPI, Django), MySQL, PostgreSQL |
 | **Quality** | Playwright, axe-core, accessibility and localization audits |
@@ -67,7 +67,7 @@ My default habit is to look at the evidence first and form the opinion after. It
   </tr>
 </table>
 
-- **[vanillaPDF](https://github.com/bishaldebroy007/vanillaPDF)**: A high-performance, privacy-first PDF editor. Essential PDF tools run directly in your browser, no uploads needed.
+- **[vanillaPDF](https://github.com/bishaldebroy007/vanillaPDF)**: VanillaPDF is a high-performance, privacy-first PDF editor forged in the fires of late-night coding and 90s anime aesthetics. It delivers essential PDF manipulation tools directly in your browser with a striking Dark/Red Manga/Cyberpunk design. ([live demo](https://vanillapdf.netlify.app/))
 - **[bangla-ui-doctor](https://github.com/bishaldebroy007/bangla-ui-doctor)**: Bangla UI Doctor scans publicly accessible websites and helps developers, QA engineers, and teams catch Bengali-specific usability, accessibility, rendering, and localization issues alongside standard web accessibility checks. ([live demo](https://bangla-ui-doctor-oopu.vercel.app/))
 <!-- PROJECTS:END -->
 
