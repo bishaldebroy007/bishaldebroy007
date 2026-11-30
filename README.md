@@ -102,7 +102,7 @@ Publications and the full record are on [ORCID](https://orcid.org/0009-0000-8224
 
 <br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bishaldebroy007&theme=tokyo-night&radius=10&hide_border=true" alt="Contribution activity graph" width="100%">
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=bishaldebroy007&theme=tokyo-night&radius=10&hide_border=true" alt="Contribution activity graph" width="100%">
 
 <br>
 
