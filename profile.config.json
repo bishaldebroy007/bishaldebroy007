@@ -1,0 +1,46 @@
+{
+  "username": "bishaldebroy007",
+  "display_name": "Bishal Deb Roy",
+  "roles": ["Software Developer", "HCI Researcher", "Full-stack Builder", "AI-native Developer"],
+  "research_org": "BRAC University",
+  "org_names": {
+    "pentaglobalsltd": "Penta Global Limited"
+  },
+  "education": "BSc in Computer Science, BRAC University",
+  "timezone": "UTC +06:00",
+  "focus": ["frontend-architecture", "scalable-systems", "hci-research", "ai-native-dev"],
+  "focus_text": "Frontend architecture, scalable systems, HCI",
+  "learning": "Distributed systems, event-driven architecture, Django and FastAPI, machine learning",
+  "belief": "follow the evidence first, then update the opinion",
+  "tagline": "one commit at a time",
+
+  "toolbox": {
+    "Frontend": "React, Next.js, Redux, React Native, TypeScript, Tailwind CSS",
+    "Backend": "Node.js, Python (FastAPI, Django), MySQL, PostgreSQL",
+    "Quality": "Playwright, axe-core, accessibility and localization audits",
+    "Research": "Mixed-methods design, qualitative analysis, academic writing"
+  },
+
+  "stack_core": ["React", "Next.js", "Redux", "React Native", "Node.js", "Tailwind CSS", "MySQL", "PostgreSQL"],
+  "practices": [
+    "Human-Computer Interaction", "Mixed-methods research", "Qualitative research", "Technical writing",
+    "Git", "Cloud computing", "Machine learning", "System design", "Accessibility", "Localization"
+  ],
+
+  "exclude_repos": ["bishaldebroy007"],
+  "exclude_languages": ["Makefile", "Batchfile", "Procfile"],
+  "max_projects": 6,
+  "max_skill_pills": 18,
+
+  "language_names": {"Jupyter Notebook": "Jupyter"},
+  "topic_names": {
+    "nextjs": "Next.js", "reactjs": "React", "react": "React", "react-native": "React Native",
+    "redux": "Redux", "nodejs": "Node.js", "node": "Node.js", "express": "Express",
+    "tailwindcss": "Tailwind CSS", "playwright": "Playwright", "bun": "Bun", "fastapi": "FastAPI",
+    "django": "Django", "flask": "Flask", "postgresql": "PostgreSQL", "postgres": "PostgreSQL",
+    "mysql": "MySQL", "mongodb": "MongoDB", "docker": "Docker", "vue": "Vue", "svelte": "Svelte",
+    "firebase": "Firebase", "supabase": "Supabase", "graphql": "GraphQL", "tensorflow": "TensorFlow",
+    "pytorch": "PyTorch", "machine-learning": "Machine learning", "vite": "Vite",
+    "typescript": "TypeScript", "javascript": "JavaScript", "python": "Python"
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="28" viewBox="0 0 1000 28" role="img">
+<title>Divider</title>
+<defs>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset="0.3" stop-color="#22d3ee" stop-opacity="0.7"/><stop offset="0.7" stop-color="#a78bfa" stop-opacity="0.7"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient><filter id="b" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<line x1="0" y1="14" x2="1000" y2="14" stroke="url(#ln)" stroke-width="1.5"/><circle r="9" cy="14" fill="#22d3ee" filter="url(#b)"><animate attributeName="cx" values="0;1000" dur="5s" repeatCount="indefinite"/></circle><circle r="3" cy="14" fill="#ffffff"><animate attributeName="cx" values="0;1000" dur="5s" repeatCount="indefinite"/></circle><g transform="translate(500,14)"><rect x="-5" y="-5" width="10" height="10" fill="#0b1020" stroke="#a78bfa" stroke-width="1.5"><animateTransform attributeName="transform" type="rotate" values="45;225;405" dur="6s" repeatCount="indefinite"/></rect></g>
+</svg>

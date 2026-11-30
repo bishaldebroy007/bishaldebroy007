@@ -1,244 +1,156 @@
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- HEADER -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--
-# Hi, I'm Bishal
-
-_Building developer-first Websites that balances speed with long-term maintainability._
--->
-
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Bishal%20Deb%20Roy&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Software%20Developer%20%7C%7C%20Frontend&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
-
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
-
-
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
+
+<img src="assets/hero.svg" alt="Bishal Deb Roy, software developer and HCI researcher" width="100%">
+
+<br>
+
+<a href="https://bishal-deb-roy.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-22d3ee?style=for-the-badge&logo=netlify&logoColor=0b1020" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/bishal-deb-roy/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://orcid.org/0009-0000-8224-4866"><img src="https://img.shields.io/badge/ORCID-a6ce39?style=for-the-badge&logo=orcid&logoColor=0b1020" alt="ORCID"></a>
+<a href="https://gitlab.com/bishal.deb.roy"><img src="https://img.shields.io/badge/GitLab-fc6d26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab"></a>
+<a href="https://dev.to/raj_cf4a9488d201bb1c91c10"><img src="https://img.shields.io/badge/DEV-0a0a0a?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV Community"></a>
+
 </div>
 
+<br>
 
-<!-- ![](https://github-visitor-counter-tau.vercel.app/api?username=bishaldebroy007) -->
+<div align="center">
+  <img src="assets/terminal.svg" alt="Terminal introduction: whoami, current work, focus areas, beliefs" width="86%">
+</div>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- ABOUT ME -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<br>
 
+## About
 
+I split my time between building software and studying how people use it. On the engineering side that means frontend architecture and full-stack work. On the research side it means human-computer interaction at BRAC University, using mixed methods to look at trust, learning and usability in a Bangladeshi context.
 
-## About Me
+My default habit is to look at the evidence first and form the opinion after. It shapes how I review code, how I design a study, and how I decide what is worth building.
 
+<!-- ABOUT:START -->
 | | |
-|---|---|
-| **Role** | Software Developer |
-| **Location** | Dhaka, Bangladesh |
-| **Focus** | Frontend architecture, and scalable systems |
-| **Education** | BSc. in Computer Science @BRAC University |
-| **Learning** | Distributed systems · Event-driven architecture · Django & FastAPI ecosystem · Fullstack Developement · Machine Learning|
+| :-- | :-- |
+| **Research** | BRAC University |
+| **Engineering** | [Penta Global Limited](https://github.com/pentaglobalsltd) |
+| **Education** | BSc in Computer Science, BRAC University |
+| **Focus** | Frontend architecture, scalable systems, HCI |
+| **Learning** | Distributed systems, event-driven architecture, Django and FastAPI, machine learning |
+| **Based in** | Dhaka, Bangladesh (UTC +06:00) |
+<!-- ABOUT:END -->
 
----
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"></div>
 
-> A curious mind guided by science, reason, and evidence. I question assumptions, value critical thinking, and believe that beliefs should follow facts—not the other way around. Always learning, always questioning.
+## Toolbox
 
-  ![Top language](https://stats.pphat.top/languages?username=bishaldebroy007)
+<div align="center">
+  <img src="assets/skills.svg" alt="Skills: JavaScript, TypeScript, React, Next.js, Node.js, Python, HCI, mixed-methods research and more" width="100%">
+</div>
 
----
+<!-- TOOLBOX:START -->
+| Area | What I work with |
+| :-- | :-- |
+| **Languages in my repos** | TypeScript, JavaScript, CSS, Python, HTML |
+| **Frontend** | React, Next.js, Redux, React Native, TypeScript, Tailwind CSS |
+| **Backend** | Node.js, Python (FastAPI, Django), MySQL, PostgreSQL |
+| **Quality** | Playwright, axe-core, accessibility and localization audits |
+| **Research** | Mixed-methods design, qualitative analysis, academic writing |
+<!-- TOOLBOX:END -->
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- GITHUB STATS (Optional) -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"></div>
 
-### GitHub Stats:
+## Featured projects
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
-</p>
+<!-- PROJECTS:START -->
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/bishaldebroy007/vanillaPDF"><img src="assets/projects/vanillapdf.svg" alt="vanillaPDF project card" width="100%"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/bishaldebroy007/bangla-ui-doctor"><img src="assets/projects/bangla-ui-doctor.svg" alt="bangla-ui-doctor project card" width="100%"></a></td>
+  </tr>
+</table>
+
+- **[vanillaPDF](https://github.com/bishaldebroy007/vanillaPDF)**: A high-performance, privacy-first PDF editor. Essential PDF tools run directly in your browser, no uploads needed.
+- **[bangla-ui-doctor](https://github.com/bishaldebroy007/bangla-ui-doctor)**: Bangla UI Doctor scans publicly accessible websites and helps developers, QA engineers, and teams catch Bengali-specific usability, accessibility, rendering, and localization issues alongside standard web accessibility checks. ([live demo](https://bangla-ui-doctor-oopu.vercel.app/))
+<!-- PROJECTS:END -->
+
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"></div>
+
+## Research
+
+My research sits where people, media and software meet, with a focus on culturally local contexts.
+
+- Trust and credibility in online video content in Bangladesh
+- How university graduates carry critical thinking and reading strategies into professional work
+- Building and evaluating software for bilingual, culturally specific users
+
+Publications and the full record are on [ORCID](https://orcid.org/0009-0000-8224-4866).
+
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"></div>
+
+## Activity
 
 <div align="center">
 
-![](https://github-readme-stats.shion.dev/api?username=bishaldebroy007&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
-![](https://streak-stats.demolab.com/?user=bishaldebroy007&theme=dark&hide_border=false)
-<!-- ![](https://github-readme-stats.shion.dev/api/top-langs/?username=bishaldebroy007&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bishaldebroy007/bishaldebroy007/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bishaldebroy007/bishaldebroy007/output/github-snake.svg">
+  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/bishaldebroy007/bishaldebroy007/output/github-snake-dark.svg" width="100%">
+</picture>
+
+<br>
+
+<img src="https://github-readme-stats.shion.dev/api?username=bishaldebroy007&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub stats" height="165">
+<img src="https://streak-stats.demolab.com/?user=bishaldebroy007&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165">
+
+<br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bishaldebroy007&theme=tokyo-night&radius=10&hide_border=true" alt="Contribution activity graph" width="100%">
+
+<br>
+
+<img src="3d-city.gif" alt="Contributions rendered as a 3D city" width="100%">
 
 </div>
 
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=bishaldebroy007&theme=tokyonight&radius=10" alt="bishaldebroy007's Activity Graph" /> </br>
-  <img src="/3d-city.gif" alt="3D City View Preview" width="100%" />
-</p>
-<!-- <p align="center">
-  <img src="/3d-city.gif" alt="3D City View Preview" width="100%" />
-</p> -->
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"></div>
 
----
+## Learning shelf
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- COMMUNITY & INITIATIVES -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--
-## Community & Initiatives
+<details>
+<summary><b>Courses and playlists I follow and recommend</b></summary>
 
-| **Initiative** | **Description** |
-|---|---|
-| **Developer Blog** | Writing technical articles, performance optimization, and real-world engineering. |
-| **Organizing Intra-programming Competition** | Co-organizing programming Competition while involved with IEEE BRAC University Student Branch. |
+<br>
 
-> Community is not just about sharing code — it's about sharing knowledge,
-> lifting each other up, and building a culture of continuous improvement.
+**Courses**
 
----
--->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- TECHNICAL STACK -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+| Course | Covers |
+| :-- | :-- |
+| MERN Stack, Interactive Cares | HTML, CSS, JS, TS, React, Next.js, Redux, Node.js, MySQL |
+| Understanding Cloud Computing, DataCamp | Cloud computing basics |
+| Intermediate Git, DataCamp | Branching strategies, collaborative workflows, resolving merge conflicts |
+| Introduction to Python, DataCamp | Variables, data types, loops, functions, basic data structures |
+| Introduction to SQL, DataCamp | SELECT queries, filtering, sorting, aggregation |
 
+**Playlists**
 
+| Topic | Tutor |
+| :-- | :-- |
+| React JS in Bangla for beginners | [Programming Shikhbo](https://youtube.com/playlist?list=PLerpoOYRrjUzBYHMq7TVTKcl6w3MQaCcZ) |
+| Thinking in React (Bangla) | [Learn with Sumit](https://youtube.com/playlist?list=PLHiZ4m8vCp9M6HVQv7a36cp8LKzyHIePr) |
+| Next.js in Bangla | [Playlist](https://youtube.com/playlist?list=PLQvUYGXiwrskS_C3MOeW0rOVB5Ny2MCR2) |
+| TypeScript, full course | [Net Ninja](https://youtube.com/playlist?list=PL4cUxeGkcC9gUgr39Q_yD6v-bSyMwKPUI) |
+| React Native | [Sheryians Coding School](https://youtu.be/JKccS9k56_I) |
+| JavaScript in depth | [Namaste JavaScript](https://youtube.com/playlist?list=PLxnjbfm5MCHFbRlyVCAqpJFdIzPN_IPID) |
+| Python, full course | [Apna College](https://youtube.com/playlist?list=PLGjplNEQ1it8-0CmoljS5yeV-GlKSUEt0) |
+| FastAPI with ML | [CampusX](https://youtube.com/playlist?list=PLKnIA16_RmvZ41tjbKB2ZnwchfniNsMuQ) |
+| FastAPI, full course | [Study Mart](https://youtube.com/playlist?list=PLKdU0fuY4OFeNGB1m9pbvPukND6NhjK4L) |
+| Gemini CLI | [Net Ninja](https://youtube.com/playlist?list=PL4cUxeGkcC9h-AKdBSCRpqjD3y6T7Xgrb) |
+| Claude Code | [Net Ninja](https://youtube.com/playlist?list=PL4cUxeGkcC9g4YJeBqChhFJwKQ9TRiivY) |
+
+</details>
+
+<br>
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
+  <a href="https://www.linkedin.com/in/bishal-deb-roy/"><img src="https://img.shields.io/badge/Let's%20talk-LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
+  <br><br>
+  <img src="assets/footer.svg" alt="Thanks for stopping by. One commit at a time." width="100%">
 </div>
-
-
-
-
-<!-- <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=bishaldebroy007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Bishal Deb Roy's GitHub Trophies" />
-</p> -->
-<p align="center">
-  <img src="/3d-city.gif" alt="3D City View Preview" width="100%" />
-</p>
-
----
-
-## Courses and Videos for Learning & Practice
-
-### Courses
-
-| **Name of the Course** | **Details** |
-|---|---|
-| **MERN Stack - Interactive Cares** | HTML · CSS · JS · TS · React · NEXT JS · Redux · Node JS · MySQL |
-| **Understanding Colud Computing - DataCamp** | Basics of Cloud Computing |
-| **Intermediate Git - DataCamp** | Branching strategies, collaborative workflows, and resolving merge conflicts |
-| **Introduction to Python - DataCamp** | Foundation in Python programming with variables, data types, loops, functions, and basic data structures |
-| **Introduction to SQL - DataCamp** | Fundamentals of querying databases with SELECT statements, filtering, sorting, and aggregating data |
-
-### YouTube Playlists I follow and Recommend
-
-| **Playlist/Video Topic** | **Tutor & Link** |
-|---|---|
-| **React js Bangla for Beginners** | [Programming Shikhbo](https://youtube.com/playlist?list=PLerpoOYRrjUzBYHMq7TVTKcl6w3MQaCcZ&si=EdmkZ3GoSt5L9hkQ)
-| **Think in a React way (Bangla)** | [Learn with Sumit-LWS-Bangladesh](https://youtube.com/playlist?list=PLHiZ4m8vCp9M6HVQv7a36cp8LKzyHIePr&si=gXUAMaoLYorZDi4L)
-| **NEXT JS Bangla** | [youtube.com/playlist?list=PLQvUYGXiwrskS_C3MOeW0rOVB5Ny2MCR2&si=0eNvDHQJA_b6a77F](youtube.com/playlist?list=PLQvUYGXiwrskS_C3MOeW0rOVB5Ny2MCR2&si=0eNvDHQJA_b6a77F][https://youtube.com/playlist?list=PLQvUYGXiwrskS_C3MOeW0rOVB5Ny2MCR2&si=0eNvDHQJA_b6a77F)
-| **TypeScript Full** | [Net Ninja](https://youtube.com/playlist?list=PL4cUxeGkcC9gUgr39Q_yD6v-bSyMwKPUI&si=vTGvaWc_IwrLXZ35)
-| **React Native** | [Sheryians Coding School](https://youtu.be/JKccS9k56_I?si=6A5ShuUxaEwYOfe1)
-| **JavaScript In-depth** | [Namaste JavaScript - Shahil Sing](https://youtube.com/playlist?list=PLxnjbfm5MCHFbRlyVCAqpJFdIzPN_IPID&si=Sp1JzFVyFWAz8GSP)
-| **Python Language Full Course** | [Apna College - Shradha Khapra](https://youtube.com/playlist?list=PLGjplNEQ1it8-0CmoljS5yeV-GlKSUEt0&si=m0Mjhilc5oQ7U2t3)
-| **FastAPI x ML** | [CampusX](https://youtube.com/playlist?list=PLKnIA16_RmvZ41tjbKB2ZnwchfniNsMuQ&si=ki8Eo8jvqm8WmpQw)
-| **FastAPI Full Course** | [Study Mart](https://youtube.com/playlist?list=PLKdU0fuY4OFeNGB1m9pbvPukND6NhjK4L&si=dMjAKIk2HzBdtNGo)
-| **Gimini CLI Tutorial** | [Net Ninja](https://youtube.com/playlist?list=PL4cUxeGkcC9h-AKdBSCRpqjD3y6T7Xgrb&si=4sDpO8ndG0pLBpz2)
-| **Claude Code Tutorial** | [Net Ninja](https://youtube.com/playlist?list=PL4cUxeGkcC9g4YJeBqChhFJwKQ9TRiivY&si=uv4HwJ5mvRm6I4Kz)
-
----
-
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- PRODUCTS & COMMUNITY -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--
-## Products & Community
-
-### Open-Source Products
-
-| **Product** | **Description** |
-|---|---|
-| **Tyro Framework** | A developer-first backend framework focused on clean architecture, modularity, and rapid application scaffolding. |
-| **Tyro Checkpoint** | Database snapshot and rollback engine for safe migrations, experimentation, and reproducible development workflows. |
-| **Tyro CLI** | Command-line toolkit for project bootstrapping, code generation, and automated development environment setup. |
-| **Tyro Guard** | Authentication and authorization library with role-based access control, API tokens, and multi-tenancy support. |
-| **TyroLabs** | Experimental and advanced feature development — a sandbox for testing new ideas before stable release. |
-
-> The goal is to provide developer-first tooling that balances speed
-> with long-term maintainability.
-
-
-### Projects
-
-| **Project** | **Description** |
-|---|---|
-| **DevToolkit** | A curated collection of scripts, configs, and templates for rapid development environment setup. |
-| **API Starter Kit** | Production-ready boilerplate for REST APIs with authentication, rate limiting, and comprehensive documentation. |
-| **Deploy Scripts** | Battle-tested deployment automation scripts for zero-downtime deployments on VPS infrastructure. |
-| **Style Guide** | Comprehensive coding standards and architectural guidelines used across all community projects. |
-| **Learning Path** | Structured roadmap and resources for developers looking to master backend engineering and system design. |
-
-> Every product starts as a problem I faced myself. If it helped me,
-> chances are it'll help someone else too.
-
----
--->
-
-
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- CONNECT -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-## Favourite Quote
-<!-- <div align="center">
-  
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
-
-</div> -->
-<div align="center">
-  
-```
-“I would rather have questions that can't be answered than answers that can't be questioned.”
-— Richard P. Feynman
-```
-
-</div>
-
----
-
-## Connect With Me
-
-<div align="center">
-
-| **Platform** | **Link** |
-|---|---|
-| **LinkedIn** | [linkedin.com/in/bishal-deb-roy-0b31241a0](https://www.linkedin.com/in/bishal-deb-roy-0b31241a0/) |
-| **Dev.to** | [dev.to/raj_cf4a9488d201bb1c91c10](https://dev.to/raj_cf4a9488d201bb1c91c10) |
-| **Email** | [reptile-antibody56@bravealias.com](mailto:reptile-antibody56@bravealias.com) |
-| **Telegram** | [t.me/bishal660](https://t.me/bishal660) |
-
-</div>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/bishal-deb-roy-0b31241a0/">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
-  </a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:rajroybishal@duck.com">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
-  </a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://bishal-deb-roy.netlify.app/">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" />
-  </a>
-</p>
-
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- SUPPORT -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-
-
-<p align="center">
-  <i>Built with focus, caffeine, and an unreasonable love for clean code.</i>
-</p>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
-</div>
-
-
