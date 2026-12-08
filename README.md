@@ -65,10 +65,16 @@ My default habit is to look at the evidence first and form the opinion after. It
     <td width="50%" align="center"><a href="https://github.com/bishaldebroy007/vanillaPDF"><img src="assets/projects/vanillapdf.svg" alt="vanillaPDF project card" width="100%"></a></td>
     <td width="50%" align="center"><a href="https://github.com/bishaldebroy007/bangla-ui-doctor"><img src="assets/projects/bangla-ui-doctor.svg" alt="bangla-ui-doctor project card" width="100%"></a></td>
   </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/bishaldebroy007/Dictionary_App"><img src="assets/projects/dictionary_app.svg" alt="Dictionary_App project card" width="100%"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/bishaldebroy007/MemeFlow-flask"><img src="assets/projects/memeflow-flask.svg" alt="MemeFlow-flask project card" width="100%"></a></td>
+  </tr>
 </table>
 
 - **[vanillaPDF](https://github.com/bishaldebroy007/vanillaPDF)**: VanillaPDF is a high-performance, privacy-first PDF editor forged in the fires of late-night coding and 90s anime aesthetics. It delivers essential PDF manipulation tools directly in your browser with a striking Dark/Red Manga/Cyberpunk design. ([live demo](https://vanillapdf.netlify.app/))
 - **[bangla-ui-doctor](https://github.com/bishaldebroy007/bangla-ui-doctor)**: Bangla UI Doctor scans publicly accessible websites and helps developers, QA engineers, and teams catch Bengali-specific usability, accessibility, rendering, and localization issues alongside standard web accessibility checks. ([live demo](https://bangla-ui-doctor-oopu.vercel.app/))
+- **[Dictionary_App](https://github.com/bishaldebroy007/Dictionary_App)**: This Python code creates a simple dictionary app using Pygame. It loads a JSON dictionary, lets users input words, searches for definitions, and suggests similar words if needed. The results are displayed on the screen. Key modules used are Pygame for the GUI, JSON for data loading, and difflib for fuzzy matching.
+- **[MemeFlow-flask](https://github.com/bishaldebroy007/MemeFlow-flask)**: A simple and elegant Flask web application that fetches and displays random memes from Reddit using the Meme API. ([live demo](https://meme-flow.netlify.app/))
 <!-- PROJECTS:END -->
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%"></div>
